@@ -5,7 +5,7 @@ import "myproject/input"
 import "myproject/coder"
 
 func main()  {
-	fmt.Println("Welcome to Encriyption CLI!")
+	fmt.Println("Welcome to the Cypher Tool!")
 
 	toEncrypt, encoding, message := input.GetInput()
 
@@ -16,7 +16,7 @@ func main()  {
 			if toEncrypt {
 				result = coder.Encrypt_rot13(message)
 			} else {
-				result = "w" // Decrypt_rot13(message)
+				result = coder.Decrypt_rot13(message)
 			}
 
 		case "reverse" :
@@ -33,6 +33,6 @@ func main()  {
 				result = "y" // Decrypt_swich(message)
 			}
 	}
-	fmt.Println("Result:")
+	fmt.Println("Result:\n")
 	fmt.Println(result)
 }
