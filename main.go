@@ -1,7 +1,7 @@
 package main
 
 import "fmt"
-import "./input"
+import "myproject/input"
 
 func main()  {
 	fmt.Println("Welcome to Encriyption CLI!")
