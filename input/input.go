@@ -2,9 +2,11 @@ package input
 
 import ("bufio"
 		"os"
+		"fmt"
+		"strings"
 		)
 
-		func GetInput(toEncrypt bool, encoding string, message string) {
+		func GetInput () (toEncrypt bool, encoding string, message string) {
 			reader := bufio.NewReader(os.Stdin)
 			for {
 				fmt.Print("Select operation (1/2):")
@@ -12,8 +14,8 @@ import ("bufio"
 				fmt.Print("2. Decrypt.")
 				fmt.Print(">")
 				input, _ := reader.ReadString('\n')
-				input = string.TrimSpace(input)
-				swich input {
+				input = strings.TrimSpace(input)
+				switch input {
 					case "1", "Encrypt":
 						toEncrypt = true
 					break
@@ -34,8 +36,8 @@ import ("bufio"
 				fmt.Print("3. Swich.")
 				fmt.Print(">")
 				input, _ := reader.ReadString('\n')
-				input = string.TrimSpace(input)
-				swich input {
+				input = strings.TrimSpace(input)
+				switch input {
 					case "1", "ROT13":
 						encoding = "rot13"
 					break
@@ -55,7 +57,7 @@ import ("bufio"
 				fmt.Print("Enter the message:")
 				fmt.Print(">")
 				input, _ := reader.ReadString('\n')
-				input = string.TrimSpace(input)
+				input = strings.TrimSpace(input)
 				if input == "" {
 					fmt.Println("error")
 					continue

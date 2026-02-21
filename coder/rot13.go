@@ -1,6 +1,5 @@
-package main
+package coder
 
-import "fmt"
 
 func Encrypt_rot13(message string) string {
 	result := ""

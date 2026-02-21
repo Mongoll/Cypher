@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 import "myproject/input"
+import "myproject/coder"
 
 func main()  {
 	fmt.Println("Welcome to Encriyption CLI!")
@@ -10,26 +11,26 @@ func main()  {
 
 	var result string
 
-	swich encoding {
+	switch encoding {
 		case "rot13" :
 			if toEncrypt {
-				result = Encrypt_rot13(message)
+				result = coder.Encrypt_rot13(message)
 			} else {
-				result = Decrypt_rot13(message)
+				result = "w" // Decrypt_rot13(message)
 			}
 
 		case "reverse" :
 			if toEncrypt {
-				result = Encrypt_reverse(message)
+				result = "e" // Encrypt_reverse(message)
 			} else {
-				result = Decrypt_reverse(message)
+				result = "r"// Decrypt_reverse(message)
 			}
 		
 		case "swich" : 
 			if toEncrypt {
-				result = Encrypt_swich(message)
+				result = "t" // Encrypt_swich(message)
 			} else {
-				result = Decrypt_swich(message)
+				result = "y" // Decrypt_swich(message)
 			}
 	}
 	fmt.Println("Result:")
