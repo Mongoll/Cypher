@@ -33,6 +33,6 @@ func main()  {
 				result = "y" // Decrypt_swich(message)
 			}
 	}
-	fmt.Println("Result:\n")
+	fmt.Println("\nResult:")
 	fmt.Println(result)
 }
