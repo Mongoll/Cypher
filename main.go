@@ -21,9 +21,9 @@ func main()  {
 
 		case "reverse" :
 			if toEncrypt {
-				result = "e" // Encrypt_reverse(message)
+				result = code.Encrypt_reverse(message)
 			} else {
-				result = "r"// Decrypt_reverse(message)
+				result = code.Encrypt_reverse(message)
 			}
 		
 		case "swich" : 
