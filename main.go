@@ -12,23 +12,23 @@ func main()  {
 	swich encoding {
 		case "rot13" :
 			if toEncrypt {
-				result = 
+				result = Encrypt_rot13(message)
 			} else {
-				result =
+				result = Decrypt_rot13(message)
 			}
 
 		case "reverse" :
 			if toEncrypt {
-				result = 
+				result = Encrypt_reverse(message)
 			} else {
-				result =
+				result = Decrypt_reverse(message)
 			}
 		
 		case "swich" : 
 			if toEncrypt {
-				result =
+				result = Encrypt_swich(message)
 			} else {
-				result =
+				result = Decrypt_swich(message)
 			}
 	}
 	fmt.Println("Result:")
