@@ -10,7 +10,7 @@ func main()  {
 	var result string
 
 	swich encoding {
-		case "root13" :
+		case "rot13" :
 			if toEncrypt {
 				result = 
 			} else {
