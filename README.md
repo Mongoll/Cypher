@@ -46,6 +46,7 @@ Result:
 Uryyb Jbeyq!
 ```
 🔑 Supported Ciphers
+
 1️⃣ ROT13
 
 ROT13 is a Caesar cipher that shifts each letter by 13 positions in the alphabet.
