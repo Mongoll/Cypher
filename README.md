@@ -116,6 +116,7 @@ Empty messages are not accepted.
 Non-alphabet characters remain unchanged (except in Switch cipher where digits are encoded).
 
 📂 Project Structure
+
 main.go          // Application entry point
 input/           // User input handling and validation
 coder/           // Encryption and decryption logic
