@@ -46,7 +46,7 @@ import (
 					case "3":
 						encoding = "switch"
 					default:
-						fmt.Println("\nInvalid input. Please enter a valid option (1, 2, or 3) and try again.\033[0m")
+						fmt.Println("\n\033[31mInvalid input. Please enter a valid option (1, 2, or 3) and try again.\033[0m")
 					continue
 				}
 				break
@@ -57,7 +57,7 @@ import (
 				input, _ := reader.ReadString('\n')
 				input = strings.TrimSpace(input)
 				if input == "" {
-					fmt.Println("You should enter code text")
+					fmt.Println("\n\033[31mYou should enter code text\033[0m")
 					continue
 				}
 				message = input
