@@ -17,3 +17,8 @@ func Encrypt_reverse(message string) string {
 	}
 	return result
 }
+func Decrypt_reverse(message string) string {
+	result := Encrypt_reverse(message)
+	
+	return result
+}
