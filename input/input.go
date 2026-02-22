@@ -1,10 +1,11 @@
 package input
 
-import ("bufio"
-		"os"
-		"fmt"
-		"strings"
-		)
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strings"
+)
 
 		func GetInput () (toEncrypt bool, encoding string, message string) {
 			reader := bufio.NewReader(os.Stdin)
@@ -15,10 +16,10 @@ import ("bufio"
 				input, _ := reader.ReadString('\n')
 				input = strings.TrimSpace(input)
 				switch input {
-					case "1", "Encrypt":
+					case "1":
 						toEncrypt = true
 					break
-					case "2", "Decrypt":
+					case "2":
 						toEncrypt = false
 					break
 					default:
@@ -36,13 +37,13 @@ import ("bufio"
 				input, _ := reader.ReadString('\n')
 				input = strings.TrimSpace(input)
 				switch input {
-					case "1", "ROT13":
+					case "1":
 						encoding = "rot13"
 					break
-					case "2", "Reverse":
+					case "2":
 						encoding = "reverse"
 					break
-					case "3", "Swich":
+					case "3":
 						encoding = "swich"
 					default:
 						fmt.Println("error")

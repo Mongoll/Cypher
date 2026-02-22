@@ -1,8 +1,10 @@
 package main
 
-import "fmt"
-import "myproject/input"
-import "myproject/coder"
+import (
+	"fmt"
+	"myproject/coder"
+	"myproject/input"
+)
 
 func main()  {
 	fmt.Println("Welcome to the Cypher Tool!")
@@ -28,9 +30,9 @@ func main()  {
 		
 		case "swich" : 
 			if toEncrypt {
-				result = "t" // Encrypt_swich(message)
+				result = coder.Encrypt_switch(message)
 			} else {
-				result = "y" // Decrypt_swich(message)
+				result = coder.Decrypt_switch(message)
 			}
 	}
 	fmt.Println("\nResult:")
