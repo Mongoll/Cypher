@@ -25,6 +25,7 @@ Make sure you have Go installed.
 
 go run main.go
 🛠 Usage Example
+```
 Welcome to the Cypher Tool!
 
 Select operation (1/2):
@@ -43,6 +44,7 @@ Enter the message:
 
 Result:
 Uryyb Jbeyq!
+```
 🔑 Supported Ciphers
 1️⃣ ROT13
 
@@ -59,10 +61,10 @@ b → o
 Applying ROT13 twice returns the original text.
 
 Example:
-
+```
 Input:  Hello
 Output: Uryyb
-
+```
 Non-alphabet characters remain unchanged.
 
 2️⃣ Reverse Cipher (Atbash-style)
@@ -80,10 +82,10 @@ b ↔ y
 Each letter is replaced by its opposite in the alphabet.
 
 Example:
-
+```
 Input:  Hello
 Output: Svool
-
+```
 Non-alphabet characters remain unchanged.
 
 3️⃣ Switch Cipher (Custom Encoding)
@@ -99,10 +101,10 @@ a-z → #26 - #51
 0-9 → #52 - #61
 
 Example:
-
+```
 Input:  Ab1
 Output: #00#27#53
-
+```
 When decrypting, the program converts these codes back to their original characters.
 
 ✅ Input Validation Rules
