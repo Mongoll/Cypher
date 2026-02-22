@@ -116,13 +116,17 @@ Empty messages are not accepted.
 Non-alphabet characters remain unchanged (except in Switch cipher where digits are encoded).
 
 📂 Project Structure
-
-├── main.go // Application entry point 
-├── input/ // User input handling and validation 
-└── coder/ // Encryption and decryption logic 
-├── rot13.go 
-├── reverse.go 
-└── switch.go
+```
+.
+|-- go.mod           // Go module definition
+|-- main.go          // Application entry point
+|-- input/
+|   |-- input.go     // User input handling and validation
+|-- coder/
+    |-- rot13.go
+    |-- reverse.go
+    |-- switch.go
+```
 
 🎯 Features Summary
 
