@@ -23,14 +23,14 @@ import (
 						toEncrypt = false
 					break
 					default:
-						fmt.Println("error")
+						fmt.Println("\n\033[31mInvalid input. Please enter a valid option (1 or 2) and try again.\033[0m")
 					continue
 				}
 				break
 			}
 
 			for {
-				fmt.Println("\nSelect cypher (1/3):")
+				fmt.Println("\n\033Select cypher (1/3):")
 				fmt.Println("1. ROT13.")
 				fmt.Println("2. Reverse.")
 				fmt.Println("3. Switch.")
@@ -44,9 +44,9 @@ import (
 						encoding = "reverse"
 					break
 					case "3":
-						encoding = "swich"
+						encoding = "switch"
 					default:
-						fmt.Println("error")
+						fmt.Println("\nInvalid input. Please enter a valid option (1, 2, or 3) and try again.\033[0m")
 					continue
 				}
 				break
