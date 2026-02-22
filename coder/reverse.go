@@ -4,16 +4,15 @@ func Encrypt_reverse(message string) string {
 	result := ""
 
 	for _,v := range message{
-		r:=rune(v)
-		if r<='z'&& r>='a'{
-			result+=string('a'+('z'-r))
+		if v<='z'&& v>='a'{
+			result+=string('a'+('z'-v))
 			continue
 		}
-		if r<='Z'&& r>='A'{
-			result+=string('A'+('Z'-r))
+		if v<='Z'&& v>='A'{
+			result+=string('A'+('Z'-v))
 			continue
 		}
-		result+=string(r)
+		result+=string(v)
 	}
 	return result
 }
