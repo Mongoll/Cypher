@@ -117,12 +117,12 @@ Non-alphabet characters remain unchanged (except in Switch cipher where digits a
 
 📂 Project Structure
 
-<pre>├── main.go // Application entry point 
+├── main.go // Application entry point 
 ├── input/ // User input handling and validation 
 └── coder/ // Encryption and decryption logic 
 ├── rot13.go 
 ├── reverse.go 
-└── switch.go </pre>
+└── switch.go
 
 🎯 Features Summary
 
