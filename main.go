@@ -25,7 +25,7 @@ func main()  {
 			if toEncrypt {
 				result = coder.Encrypt_reverse(message)
 			} else {
-				result = coder.Encrypt_reverse(message)
+				result = coder.Decrypt_reverse(message)
 			}
 		
 		case "switch" : 
